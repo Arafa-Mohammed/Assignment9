@@ -1,0 +1,30 @@
+{
+    "name": "assignment9-sticky-notes",
+    "version": "1.0.0",
+    "description": "Sticky Notes API - Assignment 9 (Users & Notes with Mongoose, JWT Auth, Aggregation)",
+    "main": "index.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "nodemon index.js"
+    },
+    "keywords": [
+        "mongoose",
+        "express",
+        "sticky-notes",
+        "jwt"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "bcryptjs": "^2.4.3",
+        "crypto-js": "^4.2.0",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.2",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.24.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.4"
+    }
+}
